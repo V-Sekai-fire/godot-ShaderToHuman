@@ -191,7 +191,8 @@ struct s2h_Triangle
 
 #ifndef S2H_FLT_MAX
 #ifdef S2H_GLSL
-    static const float S2H_FLT_MAX = intBitsToFloat(2139095039);
+    //static const float S2H_FLT_MAX = intBitsToFloat(2139095039);
+    static const float S2H_FLT_MAX = 3.40282347e+38;
 #else
     static const float S2H_FLT_MAX = 3.40282347e+38;
 #endif
